@@ -1,0 +1,20 @@
+{
+  "controle_local.v": "fe7208f92df315a30bfbe1765ba7f6374eae53b0c51a04d035352a7ef7f1a5e0",
+  "display.v": "26979f0a909ab2ce5e60d1a576010c2d39c67e36511dba0f78eff0f8f329ce70",
+  "display_independente.v": "b7c6ddd682e36f38a6f656fb74012a7b4e23daaeff7d9fd9b3b59d1654066c88",
+  "extensoes_25a36.v": "4e0218acaf79c098f8bca1e63deb10b456476574bd56c1cc4cf42f0f1c301156",
+  "modos.v": "432fe8e8fc5081cb71dd84389b7dd448296b4ec1ea3e63dd8dd859073b53fb16",
+  "processos_adicionais.v": "87064faf813fa9b31aa997fdecad12125257fde3664bd6004a0ddaf812487830",
+  "sistema_multifuncional.v": "9c16bb6c690caccb2fdd07c84f363e0f88cadefcae880ab2b807417c86e95a39",
+  "uart_packet.v": "2854e06f8056735a27a455a64938f668a0c574cd9c993e981fff9ce2ec932be7",
+  "uart_rx.v": "6e772520a4e5473ecf83810cce67fd90958be4accfcb83a896b7acd6d3a5c787",
+  "uart_tx.v": "b6c96438b3a4a64ba07795c75a69178edcbc4c0c9172725c2b7ea679c59da2c3",
+  "vga_dashboard_12.v": "6c3f2053f4a01059d4e22c49723ef50390002c389f607cb269f63a89895e2486",
+  "ProjectFPGAESP.qsf": "03d9cbdcc0d6674d860751911323847560f6e51335140c1a9f479c9c583e9ce2",
+  "ProjectFPGAESP.qpf": "d2522651c99e051f8a45e20c29d2b0c3680bacb39b45f70021a6cdec77f34bb1",
+  "sistema_multifuncional.sdc": "e105a7f9da5b894dec36fb52a2c0ab76f9414e834b7a1b0aaa541327b34ce431",
+  "ProjectFPGAESP.cdf": "c4a8148d68348335024b3fa5e9c6c5f4af242d6a85599e5e7d4f99875cf7c33f",
+  "esp32\\de10_multifuncional\\de10_multifuncional.ino": "3127edbd8596340f46ff9bf5c1e09f75bdeac9c0e630b46c923c3c00a916b044",
+  "esp32\\de10_multifuncional\\index_html.h": "fb4aa654e4d7f68ace3416fd877207cb0a0eb29b80e05461d22d06d18c90d50d",
+  "esp32\\de10_multifuncional\\interface_mobile.html": "e39d3de5ac255805161836ff4b3b7282c3c7f847a525b6d5c03dd2bfcef17d19"
+}

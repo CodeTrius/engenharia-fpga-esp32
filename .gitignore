@@ -1,0 +1,25 @@
+# Quartus build artifacts
+db/
+incremental_db/
+output_files/
+simulation/
+*.sof
+*.pof
+*.rpt
+*.smsg
+*.summary
+*.jdi
+*.jditmp
+*.pin
+*.done
+*.qws
+*.sld
+*.bak
+
+# Audit build/simulation outputs and logs
+auditoria_20261119/build_esp32/
+auditoria_20261119/work/
+*.log
+*.elf
+*.map
+*.bin
